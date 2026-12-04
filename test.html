@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="style.js" defer></script>
+</head>
+<body>
+    <button id="bgColorBtn">背景色を変更</button>
+    <div>
+        <input type="text" id="textInput">
+        <button id="displayBtn">表示</button>
+        <button id="addBtn">追加</button>
+    </div>
+    <div id="displayArea">表示エリア</div>
+    <p>現在の行数: <span id="rowCount">0</span> 件</p>
+    <table>
+        <thead>
+            <tr>
+                <th>内容</th>
+                <th>操作</th>
+            </tr>
+        </thead>
+        <tbody id="dataTableBody"></tbody>
+    </table>
+</body>
+</html>
